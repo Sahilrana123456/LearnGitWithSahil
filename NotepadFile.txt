@@ -1,0 +1,2 @@
+This is the first notepad file in git version control trial .
+this will update the master branch in GitHub repo. 
